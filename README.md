@@ -16,6 +16,8 @@ CeylonGo is a Sri Lankan tourism platform for discovering and requesting homesta
 | I want to… | Start here |
 | --- | --- |
 | Get oriented | [Start here](docs/start-here/index.md) |
+| Understand the project | [Project Overview](docs/project/project-overview.md) |
+| Explore our vision and mission | [Vision and Mission](docs/project/vision-and-mission.md) |
 | Check a capability | [Module status](docs/modules/index.md) |
 | Understand the system | [Architecture](docs/architecture/system-overview.md) |
 | Prepare the academic submission | [Academic MVP](docs/requirements/academic-mvp.md) · [Submission checklist](docs/academic/submission-checklist.md) |

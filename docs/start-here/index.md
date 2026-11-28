@@ -6,3 +6,9 @@
 - Team maintainer → [Responsibilities](../project/responsibilities.md), [decisions](../decisions/index.md), [publication policy](../development/publication.md).
 
 Use the [glossary](glossary.md) and [source inventory](../project/source-inventory.md) to interpret status claims.
+
+## Project Identity
+
+- [Project Overview](../project/project-overview.md)
+- [Vision and Mission](../project/vision-and-mission.md)
+- [Unique Selling Points](../business/unique-selling-points.md)
