@@ -1,0 +1,42 @@
+# Local Obsidian state and tool caches
+.obsidian/
+.trash/
+.cache/
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+*.tmp
+*.bak
+*.local
+*.log
+
+# Credentials, local settings and restricted evidence
+.env*
+*.pem
+*.key
+*.pfx
+*.p12
+*.kdbx
+*.sqlite*
+*.db
+*.bak.sql
+*.dump
+*.patch
+*.diff
+private/
+internal/
+restricted/
+audit-archive/
+raw-evidence/
+
+# Dependencies and generated output
+node_modules/
+dist/
+coverage/
+__pycache__/
