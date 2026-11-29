@@ -31,3 +31,10 @@ Academic acceptance is pending for the integrated baseline. Each module records 
 - [Provider workspace extensions](platform-extensions/provider-workspace.md)
 - [Public information pages](platform-extensions/public-pages.md)
 - [Flutter mobile scope](platform-extensions/mobile.md)
+
+
+## Consolidated Module Documentation
+
+- [Module Catalogue](module-catalogue.md)
+- [Module Dependencies](module-dependencies.md)
+- [Module Acceptance](module-acceptance.md)
