@@ -43,3 +43,9 @@
 - Integrated release and academic acceptance.
 
 [Back to Second Brain](../../README.md)
+
+## Documentation Baseline
+
+- [Second Brain V1.0](documentation-baseline.md)
+- [Pending Confirmations](pending-confirmations.md)
+- [Document Inventory](../start-here/document-inventory.md)

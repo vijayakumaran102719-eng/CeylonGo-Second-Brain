@@ -28,3 +28,42 @@ CeylonGo is a Sri Lankan tourism platform for discovering and requesting homesta
 | Improve this vault | [Contributing](CONTRIBUTING.md) |
 
 See [release baselines](docs/project/release-baselines.md) for revision scope and promotion criteria.
+
+## Second Brain V1.0 - Master Dashboard
+
+| Phase | Documentation Area |
+|---|---|
+| 01 | [Project Identity](docs/project/project-overview.md) |
+| 02 | [Business Documentation](docs/business/index.md) |
+| 03 | [Research Documentation](docs/research/index.md) |
+| 04 | [Requirements Documentation](docs/requirements/index.md) |
+| 05 | [Technical Architecture](docs/architecture/index.md) |
+| 06 | [UI and UX Documentation](docs/ui-ux/index.md) |
+| 07 | [Module Documentation](docs/modules/index.md) |
+| 08 | [Team and Project Management](docs/project/index.md) |
+| 09 | [Testing and Deployment](docs/quality/index.md) |
+| 10 | [Documentation Baseline V1.0](docs/project/documentation-baseline.md) |
+
+## Unique Selling Points
+
+1. Community-Based Tourism
+2. AI-Powered Travel Planning
+3. Local Business & Artisan Promotion
+4. Integrated Tourism Ecosystem
+5. Sustainable & Responsible Tourism
+
+## Documentation Resources
+
+- [Complete Document Inventory](docs/start-here/document-inventory.md)
+- [Pending Confirmations](docs/project/pending-confirmations.md)
+- [Module Catalogue](docs/modules/module-catalogue.md)
+- [Decision Index](docs/decisions/index.md)
+- [Risk Register](docs/project/risk-register.md)
+- [Templates](docs/templates/index.md)
+- [Publication Policy](docs/development/publication.md)
+
+## Baseline Notice
+
+Second Brain V1.0 consolidates project documentation.
+
+Application implementation, integrated academic acceptance and operational deployment remain subject to verification and approval.
